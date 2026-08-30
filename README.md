@@ -1,3 +1,5 @@
+
+
 # Conversor de Faturas para Anexo de Fornecedores da Declaração Periódica de IVA
 
 Cria automaticamente o anexo de fornecedores para a declaração periódica do IVA trimestral a partir das faturas exportadas do e-fatura. Uso comercial não é autorizado.
@@ -38,7 +40,7 @@ O programa pode ser executado de várias formas:
 ```bash
 python3 process_invoices.py
 ```
-Neste caso, o programa irá procurar:
+Neste caso, o programa usará os nomes predefinidos no diretório de trabalho:
 - `faturas.csv` - ficheiro de entrada com as faturas
 - `dpiva-template.xml` - modelo XML opcional
 - `dp-iva-auto.xml` - ficheiro de saída
@@ -79,4 +81,4 @@ Data Emissão;Emitente;Base Tributável;IVA
 - Os valores são guardados em cêntimos no XML (ex: 100,50€ é guardado como 10050)
 - O NIF é extraído automaticamente do modelo XML, se disponível
 - Se não for fornecido um modelo, é criada uma estrutura XML básica
-- Os ficheiros são processados em UTF-8 
+- Os ficheiros são processados em UTF-8
